@@ -19,10 +19,11 @@ API can gather telemetry data from any internet-connected application, regardles
 - Add SDK dll reference (together with config file) to your project
 - Initialize telemetry engine object by creating new Telemetry object
 
-![image.png](.attachments/image-d5835384-d70e-41bb-b781-00fc358e8736.png)
+![](https://github.com/karolzdunek/TelemetryApiRepo/blob/master/.attachments/image-d5835384-d70e-41bb-b781-00fc358e8736.png)
+
 - Start using your telemetry API :)
 
-![image.png](.attachments/image-f27465b1-180d-4b11-b44a-18c7ba68f43b.png)
+![](https://github.com/karolzdunek/TelemetryApiRepo/blob/master/.attachments/image-f27465b1-180d-4b11-b44a-18c7ba68f43b.png)
 
 # Examples:
 
